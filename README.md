@@ -10,3 +10,6 @@ go test -v ./...
 ```
 
 Expect one failed assertion showing the missing metadata.
+
+# Issue
+https://github.com/aws/aws-emulator/issues/943
